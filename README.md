@@ -11,4 +11,4 @@ I use this directory to keep track of what I've made, what I've learned from it,
 Some projects are finished, some are still being improved, and others are simply experiments that helped me learn something new.
 
 ---
-             ** <-___________-> **
+               <-___________->
